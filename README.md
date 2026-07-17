@@ -51,8 +51,8 @@ https://share.streamlit.io → New app → select the repo, branch `main`,
 main file `app.py`. The CSVs and `.pkl` artifacts are committed so the app
 loads them directly instead of retraining on every visit.
 
-Live app: **ADD YOUR URL HERE after deploying** (verify it in a private
-window before submitting).
+Live app: **https://pokemon2-syxxgka2h5iutmmyp5vbvu.streamlit.app/**
+(verified working in a private browsing window).
 
 ## Known limitations
 

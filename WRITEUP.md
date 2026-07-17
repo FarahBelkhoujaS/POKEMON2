@@ -1,5 +1,7 @@
 # Project write-up — Pokémon primary type classification
 
+**Live dashboard**: https://pokemon2-syxxgka2h5iutmmyp5vbvu.streamlit.app/
+
 ## Data source and why
 
 I used the **PokéAPI** (https://pokeapi.co/): free, no API key or
