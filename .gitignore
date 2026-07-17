@@ -1,0 +1,7 @@
+# NB: data/*.csv and the .pkl/.json artifacts must be COMMITTED
+# (the deployed app needs them)
+venv/
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
+.claude/
